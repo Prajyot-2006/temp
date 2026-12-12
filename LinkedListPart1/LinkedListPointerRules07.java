@@ -21,12 +21,7 @@ public class LinkedListPointerRules07 {
         System.out.println(b.next);
 
         // error 1 node cannot point 2 different nodes 
-        c.next = d;
+        c.next = d;  // it brokes connection with this 
         c.next = e;
-        
-
-        
-
-
     }
 }

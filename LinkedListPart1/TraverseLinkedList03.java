@@ -22,6 +22,7 @@ public class TraverseLinkedList03 {  // by using only head node
         Node c = new Node(30);
         Node d = new Node(40);
         Node e = new Node(50); 
+        // connection code 
         a.next = b;
         b.next = c;
         c.next = d;

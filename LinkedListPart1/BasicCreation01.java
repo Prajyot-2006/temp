@@ -18,7 +18,7 @@ public class BasicCreation01 {
         e.val = 50;
 
         
-
+        System.out.println(b);
         // Before connecting/linking this is what we get
         System.out.println(a.next);  // b
         System.out.println(b.next);  // c

@@ -51,9 +51,9 @@ public class ReverseLinkedListArrayList07 {
 
         arr.get(0).next = null;
 
-        Node ans = arr.get(n - 1);
+        Node ans = arr.get(n - 1);  // reversed linked list
 
-        while(ans != null) {
+        while(ans != null) {  // traversing the reversed list
             System.out.print(ans.val + " ");
             ans = ans.next;
         }
